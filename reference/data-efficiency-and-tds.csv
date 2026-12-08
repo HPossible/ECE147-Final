@@ -1,0 +1,6 @@
+model,training_sessions,recorded_training_minutes,training_seed,optimizer_steps,best_validation_cer_percent,checkpoint,run_dir
+CNN-BiGRU,4,63.04533333333333,1501,1200,100.0,logs/data-efficiency-and-tds/gru-4-sessions/checkpoints/epoch=1-step=60.ckpt,logs/data-efficiency-and-tds/gru-4-sessions
+CNN-BiGRU,8,126.33486666666667,1501,2400,45.414268493652344,logs/data-efficiency-and-tds/gru-8-sessions/checkpoints/epoch=34-step=2100.ckpt,logs/data-efficiency-and-tds/gru-8-sessions
+CNN-BiGRU,16,256.14329166666664,1501,4800,28.422685623168945,logs/gru-factorial/gru-l2-hop64-lr1e-03-bidirectional-h128-conv5/checkpoints/epoch=38-step=4680.ckpt,logs/gru-factorial/gru-l2-hop64-lr1e-03-bidirectional-h128-conv5
+TDS,16,256.14329166666664,1501,4800,21.90961456298828,logs/tds-baseline-40/checkpoints/epoch=39-step=4800.ckpt,logs/tds-baseline-40
+TDS,16,256.14329166666664,1502,4800,22.552061080932617,logs/data-efficiency-and-tds/tds-16-sessions-seed1502/checkpoints/epoch=39-step=4800.ckpt,logs/data-efficiency-and-tds/tds-16-sessions-seed1502

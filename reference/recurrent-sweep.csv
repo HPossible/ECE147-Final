@@ -1,0 +1,13 @@
+round,cell,layers,hidden_per_direction,spectrogram_hop,peak_learning_rate,max_epochs,seed,specaugment,trainable_parameters,validation_cer_percent,empty_prediction_fraction,selected_for_cell,checkpoint,run_dir
+cell_and_depth,rnn,1,64,64,0.001,40,1501,off,525859,77.6473159790039,0.004716981202363968,False,logs/recurrent-sweep/rnn-l1-hop64-lr1e-03/checkpoints/epoch=34-step=4200.ckpt,logs/recurrent-sweep/rnn-l1-hop64-lr1e-03
+cell_and_depth,gru,1,64,64,0.001,40,1501,off,739363,57.487815856933594,0.004716981202363968,False,logs/recurrent-sweep/gru-l1-hop64-lr1e-03/checkpoints/epoch=39-step=4800.ckpt,logs/recurrent-sweep/gru-l1-hop64-lr1e-03
+cell_and_depth,lstm,1,64,64,0.001,40,1501,off,846115,70.82410430908203,0.004716981202363968,True,logs/recurrent-sweep/lstm-l1-hop64-lr1e-03/checkpoints/epoch=39-step=4800.ckpt,logs/recurrent-sweep/lstm-l1-hop64-lr1e-03
+cell_and_depth,rnn,2,64,64,0.001,40,1501,off,550691,77.42578887939453,0.004716981202363968,True,logs/recurrent-sweep/rnn-l2-hop64-lr1e-03/checkpoints/epoch=39-step=4800.ckpt,logs/recurrent-sweep/rnn-l2-hop64-lr1e-03
+cell_and_depth,gru,2,64,64,0.001,40,1501,off,813859,44.4173698425293,0.004716981202363968,True,logs/recurrent-sweep/gru-l2-hop64-lr1e-03/checkpoints/epoch=34-step=4200.ckpt,logs/recurrent-sweep/gru-l2-hop64-lr1e-03
+cell_and_depth,lstm,2,64,64,0.001,40,1501,off,945443,87.15108489990234,0.03773584961891174,False,logs/recurrent-sweep/lstm-l2-hop64-lr1e-03/checkpoints/epoch=39-step=4800.ckpt,logs/recurrent-sweep/lstm-l2-hop64-lr1e-03
+hop,lstm,1,64,32,0.001,40,1501,off,846115,99.4461669921875,0.8820754885673523,False,logs/recurrent-sweep/lstm-l1-hop32-lr1e-03/checkpoints/epoch=38-step=4680.ckpt,logs/recurrent-sweep/lstm-l1-hop32-lr1e-03
+hop,rnn,2,64,32,0.001,40,1501,off,550691,100.0,1.0,False,logs/recurrent-sweep/rnn-l2-hop32-lr1e-03/checkpoints/epoch=1-step=240.ckpt,logs/recurrent-sweep/rnn-l2-hop32-lr1e-03
+hop,gru,2,64,32,0.001,40,1501,off,813859,86.35356903076172,0.01886792480945587,False,logs/recurrent-sweep/gru-l2-hop32-lr1e-03/checkpoints/epoch=36-step=4440.ckpt,logs/recurrent-sweep/gru-l2-hop32-lr1e-03
+learning_rate,rnn,2,64,64,0.0005,40,1501,off,550691,99.46832275390625,0.8679245114326477,False,logs/recurrent-sweep/rnn-l2-hop64-lr5e-04/checkpoints/epoch=39-step=4800.ckpt,logs/recurrent-sweep/rnn-l2-hop64-lr5e-04
+learning_rate,lstm,1,64,64,0.0005,40,1501,off,846115,97.87328338623047,0.5660377144813538,False,logs/recurrent-sweep/lstm-l1-hop64-lr5e-04/checkpoints/epoch=36-step=4440.ckpt,logs/recurrent-sweep/lstm-l1-hop64-lr5e-04
+learning_rate,gru,2,64,64,0.0005,40,1501,off,813859,71.40008544921875,0.004716981202363968,False,logs/recurrent-sweep/gru-l2-hop64-lr5e-04/checkpoints/epoch=36-step=4440.ckpt,logs/recurrent-sweep/gru-l2-hop64-lr5e-04
